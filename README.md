@@ -12,7 +12,7 @@
 
 "MENTOR": NEELA SANTOSH
 
-Descriotion:
+Description:
 
 In this project, I performed Predictive Analysis using Machine Learning in Google
 Colab.I used Python and Logistic Regression to train a model and predict survival 
